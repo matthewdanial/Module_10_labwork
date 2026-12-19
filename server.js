@@ -6,7 +6,7 @@ app.use(express.json());
 
 // home route
 app.get("/", (req, res) => {
-  res.json({ message: "Welcome to my Rick and Morty microservice app, updated by GitHub Actions." });
+  res.json({ message: "Welcome to my Rick and Morty microservice app, version 2 deployed by GitHub Actions." });
 });
 
 // character routes
